@@ -1,0 +1,1 @@
+export interface Inventario {\n  id?: number;\n  sucursalId?: number;\n  productoId?: number;\n  stock?: number;\n  minimo?: number;\n}}\n

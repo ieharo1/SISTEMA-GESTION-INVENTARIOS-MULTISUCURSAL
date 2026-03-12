@@ -1,0 +1,1 @@
+export interface Transferencia {\n  id?: number;\n  origenId?: number;\n  destinoId?: number;\n  fecha?: string;\n  estado?: string;\n  observacion?: string;\n}}\n

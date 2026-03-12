@@ -1,0 +1,1 @@
+export interface Sucursal {\n  id?: number;\n  nombre?: string;\n  direccion?: string;\n  telefono?: string;\n}}\n
